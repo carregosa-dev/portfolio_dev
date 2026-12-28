@@ -1,0 +1,48 @@
+/* Link das fontes */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+:root {
+    /* Cores */
+    --first-color: hsl(217, 91%, 60%);
+    --first-color-alt: hsl(217, 91%, 52%);
+    --title-color: hsl(222, 47%, 11%);
+    --black-color: hsl(222, 47%, 11%);
+    --body-color: hsl(210, 40%, 96%);
+
+    /* Fontes */
+    --fonte-principal: "Montserrat", sans-serif;
+    /* Original: --body-font */
+    --fonte-gigante: 3rem;
+    /* Original: --biggest-font-size */
+    --fonte-h1: 1.5rem;
+    /* Original: --h1-font-size */
+    --fonte-h2: 1.25rem;
+    /* Original: --h2-font-size */
+    --fonte-h3: 1rem;
+    /* Original: --h3-font-size */
+    --fonte-normal: .938rem;
+    /* Original: --normal-font-size */
+    --fonte-pequena: .813rem;
+    /* Original: --small-font-size */
+    --fonte-menor: .75rem;
+    /* Original: --smaller-font-size */
+
+    /*========== Peso da Fonte ==========*/
+    --peso-normal: 400;
+    /* Original: --font-regular */
+    --peso-medio: 500;
+    /* Original: --font-medium */
+    --peso-negrito: 600;
+    /* Original: --font-semi-bold */
+
+    /*========== Camadas (z-index) ==========*/
+    --camada-tooltip: 10;
+    /* Original: --z-tooltip */
+    --camada-fixa: 100;
+    /* Original: --z-fixed */
+}
