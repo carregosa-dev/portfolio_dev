@@ -6,13 +6,23 @@
     padding: 0;
     margin: 0;
 }
+
 :root {
     /* Cores */
-    --first-color: hsl(217, 91%, 60%);
-    --first-color-alt: hsl(217, 91%, 52%);
-    --title-color: hsl(222, 47%, 11%);
-    --black-color: hsl(222, 47%, 11%);
-    --body-color: hsl(210, 40%, 96%);
+    --cor-principal: hsl(29, 80%, 54%);
+    /* Laranja do logo (Original: --first-color) */
+    --cor-principal-escura: hsl(29, 80%, 46%);
+    /* Laranja hover (Original: --first-color-alt) */
+    --cor-secundaria: hsl(199, 77%, 45%);
+    /* Azul Ciano "DEV" */
+    --cor-titulo: hsl(0, 0%, 98%);
+    /* Branco dos títulos (Original: --title-color) */
+    --cor-texto: hsl(207, 15%, 78%);
+    /* Cinza claro para textos de leitura */
+    --cor-fundo: hsl(207, 25%, 24%);
+    /* Azul petróleo externo (Original: --body-color) */
+    --cor-card: hsl(207, 28%, 14%);
+    /* Azul escuro dos cards (Original: --black-color) */
 
     /* Fontes */
     --fonte-principal: "Montserrat", sans-serif;
@@ -45,4 +55,81 @@
     /* Original: --z-tooltip */
     --camada-fixa: 100;
     /* Original: --z-fixed */
+}
+/*========== Tipografia Responsiva (Telas Grandes) ==========*/
+@media (width >= 1150px) {
+  :root {
+    --fonte-gigante: 4.5rem;   /* Original: --biggest-font-size */
+    --fonte-h1: 2rem;          /* Original: --h1-font-size */
+    --fonte-h2: 1.5rem;        /* Original: --h2-font-size */
+    --fonte-h3: 1.25rem;       /* Original: --h3-font-size */
+    --fonte-normal: 1rem;      /* Original: --normal-font-size */
+    --fonte-pequena: .875rem;  /* Original: --small-font-size */
+    --fonte-menor: .813rem;    /* Original: --smaller-font-size */
+  }
+}
+body, 
+input, 
+button {
+    font-family: var(--fonte-principal);
+    font-size: var(--fonte-normal);
+}
+
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-titulo);
+}
+
+input,
+button {
+    background: none;
+    border: none;
+    outline: none; /* tira o contorno externo de "foco */
+}
+
+h1, h2, h3, h4 {
+    color: var(--cor-titulo);
+    font-weight: var(--peso-negrito);
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    display: block; /* remove espaço invisivel */
+    max-width: 100%; /*  impedir que estoure */
+    height: auto;
+}
+
+/* Classe da div perfil__container */
+.container {
+    max-width: 1120px;
+    margin-inline: 1rem; /* forma moderna de escrever margin-left e margin-righ */
+}
+.grid {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.section {
+    padding-block: 2rem; /* atalho moderno do CSS para escrever padding-top e padding-bottom */
+}
+
+.section__titulo {
+    width: max-content; /* Faz a largura da caixa abraçar exatamente o tamanho do texto, sem esticar na tela */
+    font-size: var(--fonte-normal);
+    font-weight: var(--peso-medio);
+    margin-bottom: 1.25rem;
+    padding: 0.25rem 1rem;
+    background-color: var(--cor-principal);
+    color: var(--cor-titulo);
+}
+
+.menu {
+    overflow: hidden; /* esconder a aba que está "fora" da tela naquele momento */
 }
