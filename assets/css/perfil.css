@@ -1,0 +1,48 @@
+.perfil__container {
+    padding-top: 1.5rem;
+}
+.perfil__imagem {
+    width: 240px;
+    height: 340px;
+    border: 3px dashed var(--cor-card);
+    transform: rotate(5deg);
+    margin: 0 auto 2rem;
+    display: grid;
+}
+.perfil__img {
+    width: 200px;
+    border-radius: 50%;
+    align-self: center;
+    justify-self: center;
+    transform: translateY(0.5rem) rotate(-5deg); /* desce no Y  e inclina para esquerda */ 
+}
+.perfil__saudacao {
+    text-align: center;
+    font-size: var(--fonte-h1);
+    font-weight: var(--peso-normal);
+}
+.perfil__nome {
+    text-align: center;
+    font-size: var(--fonte-gigante);
+}
+.perfil__botoes {
+    display: flex;
+    column-gap: 0.5rem;
+    justify-self: center;
+    margin-block: 1rem 3rem;
+    border: 1px solid var(--cor-card);
+    box-shadow: 0 4px 0 var(--cor-card);
+    border-radius: 4rem;
+    padding: 0.25rem;
+}
+.perfil__button {
+    background-color: var(--cor-fundo);
+    color: var(--cor-titulo);
+    padding: 0.75rem 1.5rem;
+    border-radius: 4rem;
+    cursor: pointer;
+    transition: background-color 0.4s;
+}
+.perfil__button:hover {
+    background-color: var(--cor-principal-escura);
+}
