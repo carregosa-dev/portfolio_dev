@@ -12,12 +12,15 @@
     <!-- CSS -->
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="assets/css/perfil.css">
+    <link rel="stylesheet" href="assets/css/perfil_secoes.css">
+    <link rel="stylesheet" href="assets/css/exibir_ocultar_secoes.css">
+    <link rel="stylesheet" href="assets/css/rodape.css">
     <title>Carregosa Dev - Currículo</title>
 </head>
 
 <body>
     <!-- Principal -->
-     <main class="menu">
+    <main class="menu">
         <div class="menu__principal">
             <section class="perfil section">
                 <div class="perfil__container container grid">
@@ -30,18 +33,223 @@
                         <h1 class="perfil__nome">Maiko Carregosa</h1>
 
                         <div class="perfil__botoes">
-                            <button class="perfil__button">Informação</button>
-                            <button class="perfil__button">Projetos</button>
+                            <button class="perfil__button menu-ativo" data-target="#info" >Informação</button>
+                            <button class="perfil__button"data-target="#projetos" >Projetos</button>
                         </div>
 
-                        <h2 class="section__titulo">Perfil</h2>
-                        <p class="perfil__descricao">Desenvolvedor em formação unindo visão prática de Administração e Pedagogia para criar softwares simples, intuitivos e úteis para comércios locais e educação. Focado em transformar rotinas reais em sistemas organizados e fáceis de usar.</p>
+                        <h2 class="secao__titulo">Perfil</h2>
+                        <p class="perfil__descricao">Desenvolvedor em formação unindo visão prática de Administração e
+                            Pedagogia para criar softwares simples, intuitivos e úteis para comércios locais e educação.
+                            Focado em transformar rotinas reais em sistemas organizados e fáceis de usar.</p>
                     </div>
                 </div>
             </section>
 
+            <div class="menu__area">
+                <div class="menu__grupo menu-ativo" data-content id="info">
+                    <div class="menu__esquerda">
+                        <!-- Habilidades -->
+                        <section class="habilidades secao">
+                            <div class="habilidades__container container">
+                                <h2 class="secao__titulo">Habilidades</h2>
+
+                                <ul class="habilidades__lista">
+                                    <li>Desenvolvimento Web Front-end</li>
+                                    <li>Experiência do Usuário (UX) & Prototipagem</li>
+                                    <li>Lógica de Programação & POO</li>
+                                    <li>Modelagem de Banco de Dados</li>
+                                    <li>Gestão de Processos & Estoque</li>
+                                    <li>Levantamento de Requisitos</li>
+                                    <li>Inglês (Em estudo • Leitura técnica)</li>
+                                </ul>
+                            </div>
+                        </section>
+
+                        <!-- Tecnologias e Ferramentas-->
+                        <section class="ferramentas secao">
+                            <div class="ferramentas__container container">
+                                <h2 class="secao__titulo">Tecnologias e Ferramentas</h2>
+
+                                <ul class="ferramentas__lista">
+                                    <li class="ferramentas__item">
+                                        <img src="assets/img/icones/html-5.svg" alt="" class="ferramentas__img">
+                                        <span class="ferramentas__nome">HTML5</span>
+                                    </li>
+
+                                    <li class="ferramentas__item">
+                                        <img src="assets/img/icones/css3.svg" alt="" class="ferramentas__img">
+                                        <span class="ferramentas__nome">CSS3</span>
+                                    </li>
+
+                                    <li class="ferramentas__item">
+                                        <img src="assets/img/icones/javascript.svg" alt="" class="ferramentas__img">
+                                        <span class="ferramentas__nome">Javascript</span>
+                                    </li>
+
+                                    <li class="ferramentas__item">
+                                        <img src="assets/img/icones/java.svg" alt="" class="ferramentas__img">
+                                        <span class="ferramentas__nome">Java</span>
+                                    </li>
+
+                                    <li class="ferramentas__item">
+                                        <img src="assets/img/icones/mysql.svg" alt="" class="ferramentas__img">
+                                        <span class="ferramentas__nome">SQL</span>
+                                    </li>
+
+                                    <li class="ferramentas__item">
+                                        <img src="assets/img/icones/figma.svg" alt="" class="ferramentas__img">
+                                        <span class="ferramentas__nome">Figma</span>
+                                    </li>
+
+                                    <li class="ferramentas__item">
+                                        <img src="assets/img/icones/git.svg" alt="" class="ferramentas__img">
+                                        <span class="ferramentas__nome">Git</span>
+                                    </li>
+
+                                    <li class="ferramentas__item">
+                                        <img src="assets/img/icones/github.svg" alt="" class="ferramentas__img">
+                                        <span class="ferramentas__nome">Github</span>
+                                    </li>
+
+                                </ul>
+                            </div>
+                        </section>
+                    </div>
+
+                    <div class="menu__direita">
+                        <!-- Experiência  -->
+                        <section class="experiencia secao">
+                            <div class="experiencia__container container">
+                                <h2 class="secao__titulo">Experiência</h2>
+
+                                <div class="experiencia__conteudo">
+                                    <article class="experiencia__dados">
+                                        <div class="experiencia__titulos">
+                                            <p>Educação Básica • 2026</p>
+                                            <h3>Professor Regente — Ensino Fundamental I</h3>
+                                        </div>
+
+                                        <ul class="esperiencia__lista">
+                                            <li>Planejamento pedagógico</li>
+                                            <li>Controle diário de frequência</li>
+                                            <li>Registros de notas</li>
+                                            <li>Acompanhamento individual de aprendizagem</li>
+                                            <li>Gamificação</li>
+                                        </ul>
+                                    </article>
+
+                                    <article class="experiencia__dados">
+                                        <div class="experiencia__titulos">
+                                            <p>ESecretaria de Saúde Pública • 2021 – 2025</p>
+                                            <h3>Recepção, Marcação de Exames e Transporte</h3>
+                                        </div>
+
+                                        <ul class="esperiencia__lista">
+                                            <li>Atendimento ao público</li>
+                                            <li>Agendamento de exames, consultas e procedimentos</li>
+                                            <li>Sistemas de regulação</li>
+                                            <li>Controle de transporte sanitário</li>
+                                        </ul>
+                                    </article>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Formação -->
+                        <section class="formacao secao">
+                            <div class="formacao__container container">
+                                <h2 class="secao__titulo">Formação</h2>
+
+                                <ul class="formacao__lista">
+                                    <li class="formacao__item">
+                                        <p>Curso concluído</p>
+                                        <h3>Programador Web</h3>
+                                    </li>
+
+                                    <li class="formacao__item">
+                                        <p>Graduação • Em andamento</p>
+                                        <h3>Análise e Desenvolvimento de Sistemas (ADS)</h3>
+                                    </li>
+
+                                    <li class="formacao__item">
+                                        <p>Curso Técnico • Em andamento</p>
+                                        <h3>Técnico em Desenvolvimento de Sistemas</h3>
+                                    </li>
+
+                                    <li class="formacao__item">
+                                        <p>Curso Técnico • Concluído</p>
+                                        <h3>Técnico em Administração</h3>
+                                    </li>
+
+                                    <li class="formacao__item">
+                                        <p>Graduação • Concluído</p>
+                                        <h3>Licenciatura em Pedagogia</h3>
+                                    </li>
+                                </ul>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+
+                <!-- Projetos -->
+                <section class="projetos secao" data-content id="projetos">
+                    <div class="projetos__container container">
+                        <h2 class="secao__titulo">Projetos </h2>
+
+                        <div class="projetos__conteudo grid">
+                            <article class="projetos__card">
+                                <a href="https://carregosa-dev.github.io/santos-pedra-mole/" target="_blank"
+                                    class="projetos__link">
+                                    <img src="assets/img/projetos/santos-pedraMole.webp" alt="" class="projetos__img">
+
+                                    <h3 class="projeto__nome">Site Oficial — Santos Pedra Mole</h3>
+                                    <p>
+                                        Landing page responsiva desenvolvida para um time de futebol amador, com seções
+                                        de história, galeria, tabela de jogos e artilheiros, utilizando HTML5, CSS3 e
+                                        JavaScript.
+                                    </p>
+                                </a>
+                            </article>
+
+                            <article class="projetos__card">
+                                <a href="https://github.com/carregosa-dev/interfaces-desktop-java-swing" target="_blank"
+                                    class="projetos__link">
+                                    <img src="assets/img/projetos/tela-java.webp" alt="" class="projetos__img">
+
+                                    <h3 class="projeto__nome">Portal do Aluno — Java Swing</h3>
+                                    <p>
+                                        Aplicação desktop orientada a objetos para navegação e cadastro de alunos,
+                                        desenvolvida com Java Swing e gerenciamento de eventos durante a formação
+                                        técnica no Senac.
+                                    </p>
+                                </a>
+                            </article>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Rodapé -->
+            <footer class="rodape">
+                <div class="rodape__container container">
+                    <a href="" target="_blank" class="rodape__link">
+                        <i class="ri-mail-line"></i>
+                        <span>carregosa.tech@gmail.com</span>
+                    </a>
+
+                    <a href="" target="_blank" class="rodape__link">
+                        <i class="ri-file-user-line"></i>
+                        <span>Currículo (CV)</span>
+                    </a>
+
+                    <a href="www.linkedin.com/in/maiko-carregosa" target="_blank" class="rodape__link">
+                        <i class="ri-linkedin-box-line"></i>
+                        <span>Linkedin</span>
+                    </a>
+                </div>
+            </footer>
         </div>
-     </main>
+    </main>
 
     <!-- Menu JS-->
     <script src="assets/js/main.js"></script>

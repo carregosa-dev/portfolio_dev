@@ -116,11 +116,11 @@ img {
     gap: 1.5rem;
 }
 
-.section {
+.secao {
     padding-block: 2rem; /* atalho moderno do CSS para escrever padding-top e padding-bottom */
 }
 
-.section__titulo {
+.secao__titulo {
     width: max-content; /* Faz a largura da caixa abraçar exatamente o tamanho do texto, sem esticar na tela */
     font-size: var(--fonte-normal);
     font-weight: var(--peso-medio);

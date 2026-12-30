@@ -1,0 +1,23 @@
+.rodape__container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem 2rem;
+    padding-block: 2rem;
+}
+.rodape__link {
+    display: flex;
+    align-items: center;
+    column-gap: 0.5rem;
+    color: var(--cor-titulo);
+    transition: transform 0.4s;
+}
+.rodape__link i {
+    font-size: 1.5rem;
+}
+.rodape__link span {
+    font-weight: var(--peso-medio);
+}
+.rodape__link:hover {
+    transform: translateY(-0.5rem);
+}

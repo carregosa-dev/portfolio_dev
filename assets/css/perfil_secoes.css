@@ -1,0 +1,81 @@
+/* Habilidades */
+.habilidades__lista {
+    list-style: initial;
+    padding-left: 2rem;
+}
+
+/* Ferramentas e tecnologias */ 
+.ferramentas__lista {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+}
+.ferramentas__item {
+    display: flex;
+    align-items: center;
+    column-gap: 0.25rem;
+    cursor: default;
+    transition: transform 0.4s;
+}
+.ferramentas__item:hover {
+    transform: translateX(0.5rem);
+}
+.ferramentas__img {
+    width: 1rem;
+}
+.ferramentas__nome {
+    font-size: var(--fonte-pequena);
+}
+
+/* Experiências */
+.experiencia__conteudo {
+    display: grid;
+    row-gap: 2rem;
+}
+.experiencia__titulos {
+    display: grid;
+    row-gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+.experiencia__titulos :is(p, h3) {
+    font-size: var(--fonte-normal);
+    font-weight: var(--peso-negrito);
+}
+.esperiencia__lista {
+    list-style: initial;
+    padding-left: 2rem;
+}
+
+/* Formação */
+.formacao__lista {
+    display: grid;
+    row-gap: 1.5rem;
+}
+.formacao__item {
+    display: grid;
+    row-gap: 0.25rem;
+}
+.formacao__item :is(p, h3) {
+    font-size: var(--fonte-normal);
+    font-weight: var(--peso-negrito);
+}
+
+/* Parojetos */
+.projetos__link {
+    display: block;
+    overflow: hidden;
+    margin-bottom: 1rem;
+    color: inherit;
+}
+.projetos__img {
+    transition: transform 0.4s;
+    margin-bottom: 1rem;
+}
+.projetos__link:hover .projetos__img {
+    transform: scale(1.1);
+}
+.projeto__nome {
+    font-size: var(--fonte-normal);
+    margin-bottom: 0.5rem;
+}
