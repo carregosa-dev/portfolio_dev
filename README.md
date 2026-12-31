@@ -29,9 +29,3 @@ Este projeto foi desenvolvido com base em um tutorial de currículo digital resp
 * **JavaScript** (Manipulação de DOM para controle de abas)
 * **ScrollReveal** & **Remix Icon v4.9.0**
 * **Google Fonts (Montserrat)**
-
----
-
-## 📬 Contato
-* **GitHub:** [https://github.com](https://github.com)
-* **E-mail:** carregosa.tech@gmail.com
