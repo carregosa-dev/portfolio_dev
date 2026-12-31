@@ -23,6 +23,7 @@
     /* Azul petróleo externo (Original: --body-color) */
     --cor-card: hsl(207, 28%, 14%);
     /* Azul escuro dos cards (Original: --black-color) */
+    --cor-folha: hsl(207, 27%, 19%);
 
     /* Fontes */
     --fonte-principal: "Montserrat", sans-serif;

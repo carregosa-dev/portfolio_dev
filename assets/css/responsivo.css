@@ -1,0 +1,72 @@
+/* Dispositivos médios */
+@media (width >= 768px) {
+    .projetos__conteudo {
+        grid-template-columns: repeat(2, 350px);
+    }
+}
+
+@media (width >= 1150px) {
+    .menu__principal {
+        max-width: 1120px;
+        margin: 4rem auto;
+        padding-inline: 10rem;
+        box-shadow: 0 0 16px var(--cor-folha);
+    }
+    .menu__grupo {
+        display: grid;
+        grid-template-columns: 320px 530px;
+    }
+    .menu__esquerda {
+        border-right: 3px dashed var(--cor-texto);
+    }
+    .secao {
+        padding-block: 2.5rem;
+    }
+    .perfil__container {
+        grid-template-columns: 540px 260px;
+        column-gap: 2rem;
+        align-items: center;
+        padding-top: 2rem;
+    }
+    .perfil__dados {
+        order: -1;
+    }
+    .perfil__saudacao,
+    .perfil__nome {
+        text-align: initial;
+    }
+    .perfil__botoes {
+        justify-self: flex-start;
+    }
+    .perfil__imagem {
+        margin: 0;
+    }
+    .ferramentas__lista {
+        flex-direction: column;
+        align-items: initial;
+    }
+    .ferramentas__item {
+        column-gap: 0.5rem;
+    }
+    .ferramentas__img {
+        width: 1.5rem;
+    }
+    .ferramentas__nome {
+        font-size: var(--fonte-normal);
+    }
+    .experiencia__titulos {
+        grid-template-columns: 200px max-content;
+        column-gap: 2rem;
+    }
+    .esperiencia__lista {
+        padding-left: 1rem;
+    }
+    .formacao__item {
+        grid-template-columns: 130px max-content;
+        column-gap: 2.5rem;
+    }
+    .rodape__container {
+        justify-content: space-between;
+        padding-block: 3rem;
+    }
+}
