@@ -2,7 +2,7 @@
 
 Landing page e currículo digital responsivo desenvolvido para centralizar minha apresentação profissional, habilidades técnicas e os projetos que venho construindo.
 
-🔗 **Acesse o projeto online:** [carregosa-dev.github.io/portfolio_dev](https://github.io)
+🔗 **Acesse o projeto online:** [carregosa-dev.github.io/portfolio_dev](https://carregosa-dev.github.io/portfolio_dev/)
 
 ---
 
