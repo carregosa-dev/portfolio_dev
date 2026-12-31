@@ -69,6 +69,10 @@
     color: inherit;
 }
 .projetos__img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    object-position: top; /* Garante que mostre o topo */
     transition: transform 0.4s;
     margin-bottom: 1rem;
 }
